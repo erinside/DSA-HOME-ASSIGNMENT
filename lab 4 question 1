@@ -1,0 +1,23 @@
+Definition
+The arrow operator (->) is used to access the members of a structure through a pointer to that structure. It is equivalent to (*p).member.
+
+program
+
+#include <stdio.h>
+
+struct Student {
+    char name[50];
+    int roll;
+    float marks;
+};
+
+int main() {
+    struct Student s = {"Rahul", 101, 85.5};
+    struct Student *p = &s;
+
+    printf("Name  : %s\n", p->name);
+    printf("Roll  : %d\n", p->roll);
+    printf("Marks : %.2f\n", p->marks);
+
+    return 0;
+}
