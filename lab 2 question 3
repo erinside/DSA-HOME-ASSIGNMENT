@@ -1,0 +1,1 @@
+a[i] and *(a + i) access the same array element because a[i] is internally equivalent to dereferencing the pointer obtained by adding i to the base address of the array.
