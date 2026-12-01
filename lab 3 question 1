@@ -1,0 +1,24 @@
+Definition of a[i]
+a[i] is the array subscript notation used to access the element at index i in an array. Array indexing starts from 0.
+
+For example, if a = {10, 20, 30}, then:
+- a[0] = 10
+- a[1] = 20
+- a[2] = 30
+Read and Print n Books
+
+
+#include <stdio.h>
+
+struct Book {
+    char title[100];
+    char author[100];
+    float price;
+};
+
+int main() {
+    int n, i;
+    struct Book b[100];
+
+    printf("Enter number of books: ");
+    scanf("%d", &n);
