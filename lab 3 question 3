@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+struct Book {
+    char title[100];
+    char author[100];
+    float price;
+};
+
+int main() {
+    int n, i, max = 0;
+    float sum = 0, average;
+    struct Book b[100];
+
+    scanf("%d", &n);
+
+    for (i = 0; i < n; i++) {
+        scanf(" %s %s %f", b[i].title, b[i].author, &b[i].price);
+        sum += b[i].price;
+    }
+
+    // Find the costliest book
+    for (i = 1; i < n; i++) {
+        if (b[i].price > b[max].price) {
+            max = i;
+        }
+    }
+
+    // Calculate average price
+    average = sum / n;
+
+    printf("Costliest: %s (%.1f)\n", b[max].title, b[max].price);
+    printf("Average = %.1f\n", average);
+
+    return 0;
+}
